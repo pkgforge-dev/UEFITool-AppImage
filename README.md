@@ -7,7 +7,7 @@
 [![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/UEFITool-AppImage)](https://github.com/pkgforge-dev/UEFITool-AppImage/releases/latest)
 
 <p align="center">
-  <img src="https://github.com/LongSoft/UEFITool/blob/new_engine/UEFITool/icons/uefitool_128x128.png" width="128" />
+  <img src="https://raw.githubusercontent.com/LongSoft/UEFITool/refs/heads/main/UEFITool/icons/uefitool_128x128.png" width="128" />
 </p>
 
 
