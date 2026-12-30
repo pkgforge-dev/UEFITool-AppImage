@@ -23,4 +23,4 @@ mkdir -p ./AppDir/bin
 cd ./UEFITool
 cmake ./ -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j$(nproc)
-mv -v build/UEFIExtract/uefiextract build/UEFIFind/uefifind build/UEFITool/uefitool ../AppDir/bin
+mv -v build/UEFIExtract/uefiextract build/UEFIBuild/uefibuild build/UEFITool/uefitool ../AppDir/bin
